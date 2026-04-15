@@ -92,7 +92,7 @@ Response (Prediction Results)
 ### 1. Clone Repository
 
 ```bash id="c9s2iv"
-git clone https://github.com/Mohan16122003/medical-diagnosis-web-app.git
+git clone https://github.com/aaryanadithya/medical-diagnosis-web-app.git
 cd medical-diagnosis-web-app
 ```
 
